@@ -1,0 +1,17 @@
+name: Improvement
+version: '1.0.0'
+main: at.arteshow.improvement.Improvement
+api-version: '26.1'
+author: ArteShow
+description: Minecraft combat practice and improvement plugin
+
+commands:
+  im:
+    description: Main Improvement command
+    usage: /im
+    permission: improvement.admin
+
+permissions:
+  improvement.admin:
+    description: Access to Improvement commands
+    default: op
